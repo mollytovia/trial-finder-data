@@ -1,7 +1,14 @@
 {
- "built": "2026-12-02T15:16:56Z",
- "count": 1728,
- "hash": "74ce4cf810a71d05",
- "added": [],
- "removed": []
+ "built": "2026-12-03T20:08:01Z",
+ "count": 1729,
+ "hash": "b0742cce47ea31b2",
+ "added": [
+  "SRC-monash-RilvegostomiginParticipantsWithHighriskM",
+  "SRC-monash-SolidTumourAP4022ndAPhase12OpenlabelStud",
+  "SRC-monash-SolidTumourXYA022ndAPhase1b2MulticenterN"
+ ],
+ "removed": [
+  "SRC-monash-SolidTumourAXA042FIH012ndPh1APhase1a1bfi",
+  "SRC-monash-SolidTumourGSUS57060152ndPhase1studyofGS"
+ ]
 }

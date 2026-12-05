@@ -1,14 +1,20 @@
 {
- "built": "2026-12-03T20:08:01Z",
- "count": 1729,
- "hash": "b0742cce47ea31b2",
+ "built": "2026-12-05T01:53:28Z",
+ "count": 1730,
+ "hash": "c0fd8e9eb4af2320",
  "added": [
-  "SRC-monash-RilvegostomiginParticipantsWithHighriskM",
-  "SRC-monash-SolidTumourAP4022ndAPhase12OpenlabelStud",
-  "SRC-monash-SolidTumourXYA022ndAPhase1b2MulticenterN"
+  "NCT06427941",
+  "NCT07743541",
+  "NCT07893054",
+  "SRC-alfred-DCC261804001",
+  "SRC-cancer-australia-Astudyofgallium68positronemissiontomogra",
+  "SRC-cancer-australia-TIMETheTimeToxicityInvolvedinMedicaltrea"
  ],
  "removed": [
-  "SRC-monash-SolidTumourAXA042FIH012ndPh1APhase1a1bfi",
-  "SRC-monash-SolidTumourGSUS57060152ndPhase1studyofGS"
+  "NCT05187884",
+  "NCT05440864",
+  "NCT06242691",
+  "NCT06460961",
+  "SRC-icon-BGBB2033301"
  ]
 }

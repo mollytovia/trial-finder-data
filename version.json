@@ -1,20 +1,13 @@
 {
- "built": "2026-12-05T01:53:28Z",
+ "built": "2026-12-06T00:39:21Z",
  "count": 1730,
- "hash": "c0fd8e9eb4af2320",
+ "hash": "6dee334cb23afc77",
  "added": [
-  "NCT06427941",
-  "NCT07743541",
-  "NCT07893054",
-  "SRC-alfred-DCC261804001",
-  "SRC-cancer-australia-Astudyofgallium68positronemissiontomogra",
-  "SRC-cancer-australia-TIMETheTimeToxicityInvolvedinMedicaltrea"
+  "ACTRN12626001401347",
+  "ACTRN12626001421325"
  ],
  "removed": [
-  "NCT05187884",
-  "NCT05440864",
-  "NCT06242691",
-  "NCT06460961",
-  "SRC-icon-BGBB2033301"
+  "SRC-cancer-australia-Astudyofgallium68positronemissiontomogra",
+  "SRC-cancer-australia-TIMETheTimeToxicityInvolvedinMedicaltrea"
  ]
 }

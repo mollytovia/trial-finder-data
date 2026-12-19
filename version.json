@@ -1,7 +1,20 @@
 {
- "built": "2026-12-18T22:20:37Z",
- "count": 1735,
- "hash": "980a628415026ee1",
- "added": [],
- "removed": []
+ "built": "2026-12-19T22:06:42Z",
+ "count": 1742,
+ "hash": "1df6b3b58c183751",
+ "added": [
+  "ACTRN12626001451392",
+  "ACTRN12626001458325",
+  "ACTRN12626001460392",
+  "ACTRN12626001463369",
+  "NCT07906717",
+  "NCT07943078",
+  "SRC-alfred-MCLA158CL03",
+  "SRC-cancer-australia-AphaseIIsinglearmfeasibilitystudyofteleh",
+  "SRC-icon-BON106101"
+ ],
+ "removed": [
+  "NCT06525220",
+  "NCT07288203"
+ ]
 }
